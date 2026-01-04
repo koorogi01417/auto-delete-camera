@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>kioku camera</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="kioku camera">
+
+  <style>
+    video {
+      width: 300px;
+      display: block;
+      margin-bottom: 10px;
+    }
+    img {
+      width: 200px;
+      display: block;
+    }
+    .photo-box {
+      border: 1px solid #ccc;
+      padding: 5px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>kioku camera</h1>
+
+  <video id="camera" autoplay></video>
+
+  <button id="shoot">撮影</button>
+
+  <!-- 撮った写真をここに追加していく -->
+  <div id="photos"></div>
+
+  <!-- JSは必ず一番下 -->
+  <script src="script.js"></script>
+</body>
+</html>
